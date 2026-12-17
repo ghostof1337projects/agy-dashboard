@@ -1,7 +1,7 @@
 # Antigravity Monitor
 
 A minimal, frameless PyQt6 desktop dashboard for tracking Google Antigravity token usage, estimated API-equivalent USD cost, and live remaining quotas across all local accounts in real time.
-![Antigravity Monitor Dashboard](https://cdn.discordapp.com/attachments/1581373791508897955/1581713461258363095/Screenshot_1.png?ex=6b201cf3&is=6b1ecb73&hm=51835bb6a72c0289d991ef30c5dc0731cb1a415d08c054301c82e4776f24dd4e&)
+![Antigravity Monitor Dashboard](https://cdn.discordapp.com/attachments/1581373791508897955/1583125649781166202/image.png?ex=6b254027&is=6b23eea7&hm=fd6d12715b05d551022084e53a3bc33588626e970c990149b54ba95273421c11&)
 ## Features
 
 - **Instant Startup** — Renders immediately from a compact local snapshot (`~/.cache/agy_monitor_v5_snap.json`) before background sync threads start.
